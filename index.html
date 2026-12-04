@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080d18">
+  <link rel="manifest" href="./manifest.json">
 <title>Brownz FX | Trade • Analyze • Grow</title>
 <style>
 *{box-sizing:border-box}
@@ -231,6 +232,14 @@ loadChart();
 setInterval(loadMarkets,60000);
 setInterval(loadChart,60000);
 </script>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .catch(error => console.log("Service worker:", error));
+  });
+}
+  </script>
 </body>
   </html>
   
