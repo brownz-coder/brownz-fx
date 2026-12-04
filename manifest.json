@@ -1,0 +1,12 @@
+
+{
+  "name": "Brownz FX",
+  "short_name": "Brownz FX",
+  "description": "Trade • Analyze • Grow",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080d18",
+  "theme_color": "#080d18",
+  "orientation": "portrait"
+}
